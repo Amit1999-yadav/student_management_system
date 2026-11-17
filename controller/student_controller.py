@@ -21,13 +21,4 @@ class StudentController:
     def search_student(self, id):
         return self.dao.search_student(id)
 
-    def update_student(self, id, name, age, course, email, phone):
-
-        student = Student(
-            id, name, age, course, email, phone
-        )
-
-        return self.dao.update_student(student)
-
-    def delete_student(self, id):
-        return self.dao.delete_student(id)
+  
